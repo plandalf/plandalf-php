@@ -1,0 +1,32 @@
+{
+    "name": "plandalf/plandalf-php",
+    "description": "PHP client for the Plandalf public API and webhook signature verification",
+    "keywords": [
+        "plandalf",
+        "checkout",
+        "stripe",
+        "payments",
+        "webhooks"
+    ],
+    "homepage": "https://plandalf.com",
+    "license": "MIT",
+    "support": {
+        "docs": "https://plandalf.com/docs",
+        "issues": "https://github.com/plandalf/plandalf-php/issues",
+        "source": "https://github.com/plandalf/plandalf-php"
+    },
+    "require": {
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.9",
+        "guzzlehttp/psr7": "^2.7",
+        "psr/http-client": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Plandalf\\": "src/"
+        }
+    }
+}
